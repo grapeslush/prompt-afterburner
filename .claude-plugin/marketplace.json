@@ -1,0 +1,5 @@
+{
+  "name": "prompt-afterburner",
+  "owner": { "name": "grapeslush" },
+  "plugins": [{ "name": "prompt-afterburner", "source": "./" }]
+}

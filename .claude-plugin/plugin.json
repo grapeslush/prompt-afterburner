@@ -1,0 +1,47 @@
+{
+  "name": "prompt-afterburner",
+  "version": "0.1.0",
+  "description": "Prompt Afterburner: a Master Prompt button above the prompt box that rewrites your draft into a clearer, more structured, more ambitious prompt before you send it.",
+  "author": {
+    "name": "grapeslush",
+    "url": "https://github.com/grapeslush"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/grapeslush/prompt-afterburner",
+  "repository": "https://github.com/grapeslush/prompt-afterburner",
+  "keywords": [
+    "prompt",
+    "rewrite",
+    "master-prompt",
+    "prompt-engineering",
+    "mod"
+  ],
+  "types": "./types/index.d.ts",
+  "userConfig": {
+    "model": {
+      "type": "string",
+      "title": "Rewrite model",
+      "description": "The model that rewrites your draft: an alias or a full model id. It runs on the account this Claude Code session is signed in with.",
+      "default": "claude-fable-5-2"
+    },
+    "effort": {
+      "type": "string",
+      "title": "Rewrite effort",
+      "description": "How hard the model thinks about the rewrite. Higher is slower.",
+      "options": [
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max"
+      ],
+      "default": "medium"
+    },
+    "trigger": {
+      "type": "string",
+      "title": "Typed trigger",
+      "description": "End a prompt with a space and this text, then press Enter, to rewrite it instead of sending it. Leave empty to turn the typed trigger off.",
+      "default": "++"
+    }
+  }
+}
