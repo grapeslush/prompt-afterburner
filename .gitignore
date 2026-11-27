@@ -1,0 +1,7 @@
+# macOS and editor files
+.DS_Store
+*~
+*.swp
+
+# Logs
+*.log
